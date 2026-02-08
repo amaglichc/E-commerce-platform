@@ -1,0 +1,5 @@
+./venv
+*.csv
+catboost_info
+__cache__
+*.pyc
